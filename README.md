@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="logo.png" alt="transferit-by BV logo" width="120" />
-
 # transferit-by BV
 
 **Move your memories between iPhone and Windows.**
