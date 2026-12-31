@@ -20,7 +20,7 @@ A local-first Windows desktop app for transferring photos, videos, documents, mu
 
 ## 📥 Download
 
-Download the latest Windows installer from the repository's **Releases** page.
+Download the latest Windows installer from the repository's [**Releases**](https://github.com/biplavsharma/transferit-by-BV/releases) page.
 
 > **Note:** transferit-by BV is currently distributed as a Windows application. The source code is private during this release phase.
 
